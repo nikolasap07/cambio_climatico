@@ -3,6 +3,6 @@ Este programa permitiría que personas de diferentes lugares del mundo conozcan 
 
 Este proyecto es la creacion de un chatbot para que tenga una interfaz gráfica, un sistema de puntos, estadísticas y un ranking de hábitos ecológicos.
 # comando
-!ayuda: muestra todos los comandos.
-!consejo: Da un consejo ecológico aleatorio.
-!ecoCalcula las emisiones estimadas de CO₂.
+- !ayuda: muestra todos los comandos.
+- !consejo: Da un consejo ecológico aleatorio.
+- !ecoCalcula las emisiones estimadas de CO₂.
